@@ -1,6 +1,6 @@
 {
- "last_issue": 14,
- "last_sent": "2026-11-26 05:07",
+ "last_issue": 15,
+ "last_sent": "2026-11-29 03:36",
  "sent_repos": [
   "onehumanbeing/esp32-iphone-agent",
   "hypit-ai/hypit",
@@ -66,8 +66,12 @@
   "erkamyaman/rust-anything",
   "Umbra9179/clipboard-history-manager-windows",
   "iamajmeena/neonclipping",
-  "BaaRai/ARTEX"
+  "BaaRai/ARTEX",
+  "Codelab781/windows-clipboard-sync-manager",
+  "flint63-code/gitdesk-windows",
+  "simplexai-labs/linger",
+  "alibaba/open-code-review"
  ],
- "last_shortcode": "aafcffb32c0d4bf6ab55ad3015d15ac1",
- "last_title": "老代码换Rust，竟还能边换边验货"
+ "last_shortcode": "6e9f3cfc004b4c4f9d03f7daa0210bbc",
+ "last_title": "AI 项目又悄悄涨星了，看看有没有你的菜"
 }
