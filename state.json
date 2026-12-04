@@ -1,6 +1,6 @@
 {
- "last_issue": 15,
- "last_sent": "2026-11-29 03:36",
+ "last_issue": 16,
+ "last_sent": "2026-12-05 04:22",
  "sent_repos": [
   "onehumanbeing/esp32-iphone-agent",
   "hypit-ai/hypit",
@@ -70,8 +70,12 @@
   "Codelab781/windows-clipboard-sync-manager",
   "flint63-code/gitdesk-windows",
   "simplexai-labs/linger",
-  "alibaba/open-code-review"
+  "alibaba/open-code-review",
+  "wrong-nebula/forma",
+  "Niko1221/Strata",
+  "alesha-pro/llm.asm",
+  "l0ng-ai/openidea"
  ],
- "last_shortcode": "6e9f3cfc004b4c4f9d03f7daa0210bbc",
- "last_title": "AI 项目又悄悄涨星了，看看有没有你的菜"
+ "last_shortcode": "2ff42c6c8a084b5caffa48e7cd858839",
+ "last_title": "这几个 AI 项目最近涨星有点猛"
 }
