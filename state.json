@@ -1,6 +1,6 @@
 {
- "last_issue": 17,
- "last_sent": "2026-12-08 09:21",
+ "last_issue": 18,
+ "last_sent": "2026-12-11 13:22",
  "sent_repos": [
   "onehumanbeing/esp32-iphone-agent",
   "hypit-ai/hypit",
@@ -78,8 +78,12 @@
   "wrong-nebula/sculta",
   "bilawalsidhu/gods-eye-view",
   "ersinkoc/phonebox",
-  "opensetlabs/openset-llm"
+  "opensetlabs/openset-llm",
+  "51bodila/all-uncensored-ai",
+  "HKUDS/Game-Anything",
+  "gary23w/f-ck_data_brokers",
+  "Covex-Code/covex-neuron"
  ],
- "last_shortcode": "cd39bbc390f849a5ad74458e54e64e13",
- "last_title": "这些 AI 项目最近涨星有点猛"
+ "last_shortcode": "935aa1df24d24ee187e3e85f8a1fca64",
+ "last_title": "想让 AI 帮你删数据、做游戏、装本地模型？"
 }
