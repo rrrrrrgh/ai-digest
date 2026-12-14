@@ -1,6 +1,6 @@
 {
- "last_issue": 18,
- "last_sent": "2026-12-11 13:22",
+ "last_issue": 19,
+ "last_sent": "2026-12-14 11:20",
  "sent_repos": [
   "onehumanbeing/esp32-iphone-agent",
   "hypit-ai/hypit",
@@ -82,8 +82,12 @@
   "51bodila/all-uncensored-ai",
   "HKUDS/Game-Anything",
   "gary23w/f-ck_data_brokers",
-  "Covex-Code/covex-neuron"
+  "Covex-Code/covex-neuron",
+  "ACE-Music/ACE-Music-V1-Flash",
+  "nexu-io/opengame",
+  "gelenmedya/rustyfiles",
+  "tarpetos/mimvox"
  ],
- "last_shortcode": "935aa1df24d24ee187e3e85f8a1fca64",
- "last_title": "想让 AI 帮你删数据、做游戏、装本地模型？"
+ "last_shortcode": "bd20103bb2584eceb29eb4f65d857aa7",
+ "last_title": "一句话做个游戏，还能克隆你的声音"
 }
