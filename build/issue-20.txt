@@ -1,2 +1,2 @@
-GitHub上这些AI项目真在悄悄涨星
-本期：freefall / dsh-purge / Luna-Translator
+语音助手和本地推理，这波AI项目有点意思。
+本期：freefall / dsh-purge / basalt

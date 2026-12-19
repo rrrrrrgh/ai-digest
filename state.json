@@ -1,6 +1,6 @@
 {
- "last_issue": 19,
- "last_sent": "2026-12-14 11:20",
+ "last_issue": 20,
+ "last_sent": "2026-12-20 00:35",
  "sent_repos": [
   "onehumanbeing/esp32-iphone-agent",
   "hypit-ai/hypit",
@@ -86,8 +86,12 @@
   "ACE-Music/ACE-Music-V1-Flash",
   "nexu-io/opengame",
   "gelenmedya/rustyfiles",
-  "tarpetos/mimvox"
+  "tarpetos/mimvox",
+  "walidboulanouar/freefall",
+  "kingcharleslzy-ai/dsh-purge",
+  "jesdga95/basalt",
+  "VUILabsAI/Luna-Translator"
  ],
- "last_shortcode": "bd20103bb2584eceb29eb4f65d857aa7",
- "last_title": "一句话做个游戏，还能克隆你的声音"
+ "last_shortcode": "3c4fa2af0cf442a9afc0d58be47bb991",
+ "last_title": "语音助手和本地推理，这波AI项目有点意思。"
 }
