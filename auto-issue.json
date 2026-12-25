@@ -1,8 +1,8 @@
 {
  "issue_no": 21,
- "date": "2026-12-22",
- "push_title": "装个会听话的AI助手，它替你点鼠标",
- "title": "装个会听话的AI助手，它替你点鼠标",
+ "date": "2026-12-25",
+ "push_title": "最近 GitHub 上这几款 AI 工具，越用越像人",
+ "title": "最近 GitHub 上这几款 AI 工具，越用越像人",
  "hook": "这期是电脑没人看着时自动出的「速报」：项目介绍已经翻成中文，配了图和演示，但我不吹彩虹屁——想看带梗的精读版，等你打开电脑叫我一声。",
  "intro": "筛选只看三件事：涨星速度、新鲜度、是不是真能上手。介绍来自项目 README 的翻译整理，原文放在每张卡片下面一行，方便你核对。",
  "picks": [
@@ -12,90 +12,89 @@
    "repo": "saadkamal/opensky",
    "tag": "AI Agent",
    "repeat": false,
-   "meta": "★7.4k · +938/天 · JavaScript · 8 天龄",
-   "one_liner": "给电脑装个会听话的AI小助手，说句话它替你点鼠标。",
+   "meta": "★8.4k · +778/天 · JavaScript · 11 天龄",
+   "one_liner": "给电脑装个听得懂人话的助手，说一句它替你点鼠标。",
    "desc_raw": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-   "stars": 7363,
-   "stars_per_day": 937.8,
+   "stars": 8429,
+   "stars_per_day": 778.0,
    "language": "JavaScript",
-   "age_days": 7.9,
+   "age_days": 10.8,
    "why": [
-    "涨星一天近千，是眼下最热的桌面AI代理方向",
-    "能离线跑，不联网也能用，隐私敏感的人可以试试",
-    "macOS和Windows都有签名安装包，普通人不用折腾"
+    "一天涨近 800 星，开源桌面 AI 助手正在被更多人试水。",
+    "和只能聊天的助手不同，它直接接管鼠标键盘，能真干活。",
+    "替代品的付费方案刚火，这个免费且能离线跑，值得先看一眼。"
    ],
    "how": "装个 Node 就能跑；要 Mac",
    "url": "https://github.com/saadkamal/opensky",
    "cover": "https://gh-proxy.com/https://raw.githubusercontent.com/saadkamal/opensky/main/docs/demo/shopping-preview.jpg",
    "demo": "https://saadkamal.github.io/opensky/demo/shopping.mp4",
    "desc_en": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-   "detail": "平时开软件、点按钮、翻页面这些琐碎操作，本来得自己动手。这项目让你用语音或打字下指令，AI会帮你在窗口里打开应用、指按钮、点击、滚动和打字。可以登录ChatGPT、填自己的API Key，或者用Ollama和Whisper全部离线跑，Mac和Windows装完就能用语音。",
-   "try_it": "先去GitHub Releases下载Mac或Windows的签名安装包，装完先用语音让它打开计算器。",
+   "detail": "这玩意儿是个开源桌面助手，能跨 macOS、Windows、Linux 帮你开应用、找按钮、点击滚动打字。用语音或文字下指令，它就在屏幕上照做，比如帮你找评论、翻到某个页面。可以用 ChatGPT 账号、自己的 API Key，或者完全离线靠 Ollama 和 Whisper 跑；Mac 和 Windows 装完语音就能用，但离线那套得自己配模型。",
+   "try_it": "先装个 Mac 或 Windows 版本，用语音让它打开计算器或记事本，看它怎么动鼠标。",
    "tags": [
+    "免费开源",
     "要 API Key",
-    "本地跑",
-    "免费开源"
+    "本地跑"
    ]
   },
   {
    "emoji": "🔭",
-   "name": "iFixAi",
-   "repo": "ifixai-ai/iFixAi",
-   "tag": "AI 项目",
-   "repeat": false,
-   "meta": "★4.7万 · +198/天 · Python · 8 个月龄",
-   "one_liner": "给 AI 助手做「模拟考」的独立审计工具，看它有没有越权。",
-   "desc_raw": "Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what is supposed to do? With iFixAi you can have this answer in less than 120 seconds.",
-   "stars": 47457,
-   "stars_per_day": 198.4,
-   "language": "Python",
-   "age_days": 239.2,
-   "why": [
-    "AI 助手开始自己干活，越权风险正从设想变成日常事故",
-    "和纯安全扫描不同，它连公司治理、角色权限一起考",
-    "适合已经让 agent 接真实业务、又不放心放手的团队；风险是模拟环境搭起来要花点功夫"
-   ],
-   "how": "装个 Python 环境就能跑",
-   "url": "https://github.com/ifixai-ai/iFixAi",
-   "cover": "https://opengraph.githubassets.com/1/ifixai-ai/iFixAi",
-   "desc_en": "Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what is supposed to do? With iFixAi you can have this answer in less than 120 seconds.",
-   "detail": "你给 AI 助手派活，最怕它乱来、越界、干没人授权的事。iFixAi 把它丢进一个模拟公司环境，塞进真实一天会遇到的请求，包括故意越权的，再由一个裁判逐条打分。每个问题都列出「问了什么、它做了什么」。门槛是得先接上你自己的 agent，要配 API Key，用命令行跑。",
-   "try_it": "先拿一个测试用 agent 跑官方 quick start，看裁判挑出哪些越权回复，再决定要不要接真业务。",
-   "tags": [
-    "要 API Key",
-    "命令行",
-    "免费开源"
-   ]
-  },
-  {
-   "emoji": "🔭",
-   "name": "stickman-video-director",
-   "repo": "doorlessai/stickman-video-director",
+   "name": "DeskDive",
+   "repo": "lymvista/DeskDive",
    "tag": "Coding Agent",
    "repeat": false,
-   "meta": "★1.3万 · +93/天 · Python · 5 个月龄",
-   "one_liner": "把一段脚本变成火柴人动画短视频的 AI 小工具",
-   "desc_raw": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-   "stars": 13185,
-   "stars_per_day": 93.2,
-   "language": "Python",
-   "age_days": 141.5,
+   "meta": "★6.3k · +610/天 · Rust · 10 天龄",
+   "one_liner": "给 AI 装上眼睛和手，让它能直接操作你的桌面",
+   "desc_raw": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
+   "stars": 6321,
+   "stars_per_day": 610.2,
+   "language": "Rust",
+   "age_days": 10.4,
    "why": [
-    "一天涨近 93 星，说明做无脸视频的人真在找这种工具",
-    "MIT 开源免费，对比动辄每月 50 美元的同类 SaaS 更划算",
-    "两种模式可选：用视频模型生成，或用代码做分层动画"
+    "星数每天涨 600 多，说明桌面自动化这波真在起量",
+    "比同类轻得多，单文件才 21 MiB，不用装浏览器内核",
+    "有本地确认卡片挡着，AI 不能偷偷乱点，风险可控"
    ],
-   "how": "装个 Python 环境就能跑",
-   "url": "https://github.com/doorlessai/stickman-video-director",
-   "cover": "https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif",
-   "demo": "https://www.youtube.com/watch?v=lJKeIzPzrWE",
-   "desc_en": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-   "detail": "做无脸短视频最麻烦的是画面。它把脚本、配音、字幕和音效串成一条流程，你发一句话给 AI 助手，确认脚本和预览，就能拿到成品视频。内置 20 多种画风，不用装 After Effects，也不用买剪辑软件，但要会配 AI 助手和模型。",
-   "try_it": "先拿一条 30 秒旧文案，用默认黑白风跑一遍，看成品能不能直接发。",
+   "how": "要 Mac",
+   "url": "https://github.com/lymvista/DeskDive",
+   "cover": "https://gh-proxy.com/https://raw.githubusercontent.com/lymvista/DeskDive/main/assets/deskdive-agent-flow.png",
+   "desc_en": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
+   "detail": "AI 模型和编程助手平时只能看文字，没法直接看屏幕、点鼠标。DeskDive 是个本地小工具，把截图和键鼠控制打包成标准接口，接上你现有的 AI 就能用——它看屏幕、动鼠标、敲键盘，随时能停。装一个二进制文件就行，支持 Linux、macOS、Windows，不需要浏览器或显卡。",
+   "try_it": "去 GitHub Releases 下你系统的版本，跑起来后把截图接口接给 Claude 或 GPT，让它帮你点个网页试试。",
+   "tags": [
+    "命令行",
+    "免费开源",
+    "本地跑"
+   ]
+  },
+  {
+   "emoji": "🔭",
+   "name": "CodexPlusPlus",
+   "repo": "BigPizzaV3/CodexPlusPlus",
+   "tag": "AI 项目",
+   "repeat": false,
+   "meta": "★3.4万 · +145/天 · Rust · 8 个月龄",
+   "one_liner": "给 Codex、Claude 这些 AI 编程工具加个统一管理后台，像遥控器。",
+   "desc_raw": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服",
+   "stars": 33940,
+   "stars_per_day": 145.4,
+   "language": "Rust",
+   "age_days": 233.4,
+   "why": [
+    "50 多个 Agent 共用一份供应商列表，Key 挂了自动换上游",
+    "星数 3.3 万、每天涨 145，正是 AI 编程工具爆发期",
+    "适合同时用 Codex 和 Claude 的人，但配置环节有点绕"
+   ],
+   "how": "看 README 照着装，一般半小时内",
+   "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
+   "cover": "https://gh-proxy.com/https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlus/main/docs/images/readme-preview/home.webp",
+   "desc_en": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服",
+   "detail": "它解决的是多个 AI 编程 Agent 各管各的、供应商和 Key 到处填的问题。装好后双击打开管理器，在界面里启动 Codex、Claude Code 等，用一句话让 AI 帮你造拓展。门槛是要会配 API Key 和供应商，不写代码也能用。",
+   "try_it": "先装好，双击打开管理器，把 Codex 和 Claude 的供应商都填一遍，看首页能不能正常显示用量。",
    "tags": [
     "要 API Key",
     "命令行",
-    "免费开源"
+    "有中文"
    ]
   },
   {
@@ -104,24 +103,24 @@
    "repo": "simplexai-labs/PolyStrata",
    "tag": "大模型",
    "repeat": false,
-   "meta": "★3.1k · +40/天 · C++ · 3 个月龄",
-   "one_liner": "把大模型装进你电脑，像本地播放器一样离线用",
+   "meta": "★3.2k · +40/天 · C++ · 3 个月龄",
+   "one_liner": "在自己电脑上装个AI大脑，断网也能聊天写代码。",
    "desc_raw": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.",
-   "stars": 3057,
-   "stars_per_day": 39.8,
+   "stars": 3158,
+   "stars_per_day": 39.5,
    "language": "C++",
-   "age_days": 76.9,
+   "age_days": 79.9,
    "why": [
-    "8GB 显存笔记本也能实时跑 35B 模型，不用买服务器",
-    "两个月涨了 3000 多星，每天约 40 星，热度在往上走",
-    "本地跑，对话和代码都不出电脑，适合在意隐私的人"
+    "本地跑不联网，聊天和代码不上传云端",
+    "8GB显卡笔记本就能实时跑，不用顶配",
+    "一键装、还能直接接Claude Code这类工具"
    ],
    "how": "要显卡，显存越大越好",
    "url": "https://github.com/simplexai-labs/PolyStrata",
    "cover": "https://gh-proxy.com/https://raw.githubusercontent.com/simplexai-labs/PolyStrata/main/docs/media/claude-code-demo.gif",
    "desc_en": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.",
-   "detail": "它让你在自己电脑上跑大模型，不用连服务器，聊天、写代码、接编程助手都行。Windows 和 Linux 都有安装包，点一下就行；跑起来后会在本机开一个接口，Claude Code 这类工具直接连。门槛是得有一块像样的显卡，8GB 显存起步，再花点时间下载模型。",
-   "try_it": "去 GitHub 搜 PolyStrata，下 Windows 一键包，选个 8GB 显存能跑的模型，开始聊。",
+   "detail": "以前想用大模型得租服务器或买云端会员。PolyStrata把十几个模型打包成Windows/Linux一键安装，装完在本地跑，还能接OpenAI/Anthropic接口给编程工具用。门槛是要有能跑的显卡，且模型文件不小、得留硬盘空间。",
+   "try_it": "去仓库下Windows一键包，装完先跑最小的模型试聊天，卡就换更小量化版。",
    "tags": [
     "要显卡",
     "本地跑",
@@ -130,6 +129,7 @@
   }
  ],
  "outro": "速报只解决「不漏」。精读版会解释这东西到底能干嘛、坑在哪、你该不该动手。",
- "footer": "AI 项目雷达 · 第 21 期（自动速报）· 2026-12-22",
+ "footer": "AI 项目雷达 · 第 21 期（自动速报）· 2026-12-25",
+ "compare": "opensky 和 DeskDive 都让 AI 操作电脑，前者语音点鼠标，后者给 AI 眼睛手，按需选。",
  "copy_mode": "llm"
 }

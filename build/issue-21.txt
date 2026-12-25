@@ -1,2 +1,2 @@
-装个会听话的AI助手，它替你点鼠标
-本期：opensky / iFixAi / stickman-video-director
+最近 GitHub 上这几款 AI 工具，越用越像人
+本期：opensky / DeskDive / CodexPlusPlus
