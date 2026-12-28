@@ -1,2 +1,2 @@
-最近 GitHub 上这几款 AI 工具，越用越像人
-本期：opensky / DeskDive / CodexPlusPlus
+能替你操作电脑的AI，还免费
+本期：opensky / blood-browser / DeskDive

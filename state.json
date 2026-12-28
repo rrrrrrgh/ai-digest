@@ -1,6 +1,6 @@
 {
- "last_issue": 20,
- "last_sent": "2026-12-20 00:35",
+ "last_issue": 21,
+ "last_sent": "2026-12-29 06:02",
  "sent_repos": [
   "onehumanbeing/esp32-iphone-agent",
   "hypit-ai/hypit",
@@ -90,8 +90,12 @@
   "walidboulanouar/freefall",
   "kingcharleslzy-ai/dsh-purge",
   "jesdga95/basalt",
-  "VUILabsAI/Luna-Translator"
+  "VUILabsAI/Luna-Translator",
+  "saadkamal/opensky",
+  "context-dot-dev/blood-browser",
+  "lymvista/DeskDive",
+  "BigPizzaV3/CodexPlusPlus"
  ],
- "last_shortcode": "3c4fa2af0cf442a9afc0d58be47bb991",
- "last_title": "语音助手和本地推理，这波AI项目有点意思。"
+ "last_shortcode": "dc86eac44424459396cc97c6a50a8309",
+ "last_title": "能替你操作电脑的AI，还免费"
 }
