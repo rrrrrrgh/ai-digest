@@ -1,0 +1,2 @@
+有个 AI 项目，能指挥你的账号画图剪片
+本期：gflow4ai / openfilm / stickman-video-director
